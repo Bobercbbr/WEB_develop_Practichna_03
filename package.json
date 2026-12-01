@@ -1,0 +1,26 @@
+{
+  "name": "generic-service-layer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Узагальнений сервісний шар, DTO та декоратори TypeScript (практична робота №3)",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "typescript",
+    "generics",
+    "decorators",
+    "utility-types",
+    "repository-pattern"
+  ],
+  "author": "Бартко Богдан Романович",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
